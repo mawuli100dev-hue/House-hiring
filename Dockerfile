@@ -23,4 +23,8 @@ COPY . .
 # Exposer le port de l'application
 EXPOSE 3000
 
+# Script de démarrage
+COPY start.sh /start.sh
+RUN chmod +x /start.sh
+
 CMD ["npm", "start"]
